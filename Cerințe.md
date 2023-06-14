@@ -6,7 +6,7 @@
 6. [x] Refactoring, code standards 
 7. [x] Comentarii cod
 8. [ ] Design patterns 
-9. [x] Folosirea unui tool de AI care ajuta in timpul dezvoltării software penttru:
+9. [x] Folosirea unui tool de AI care ajuta in timpul dezvoltării software pentru:
 - generare content
 - generare componenta CSS
 - rezolvare bug-uri
