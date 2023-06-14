@@ -1,0 +1,10 @@
+1. [x] [User stories](https://github.com/BiancaGabriela06/ProjectMDS/wiki/User-Stories), [Backlog creation](https://trello.com/invite/b/Cn2HAbvX/ATTI209482311719f1c4f45c5693c30c38f6D9854F38/mds-proiect-byteboost) 
+2. [x] [Diagrame](https://github.com/BiancaGabriela06/ProjectMDS/wiki/Diagrams)
+3. [x] Source control cu git
+4. [ ] Teste automate 
+5. [x] Raportare bug și rezolvare cu pull request 
+6. [x] Refactoring, code standards 
+7. [x] Comentarii cod
+8. [ ] Design patterns 
+9. [ ] Folosirea unui tool de AI care ajuta in timpul dezvoltării software
+10. [ ] Demo
