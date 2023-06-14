@@ -1,7 +1,7 @@
 # ByteBoost
 
 Proiect realizat pentru "Metode de dezvoltare software", curs din cadrul Facultății de Matematică și Informatică, Universitatea București, anul 2, semestrul 2.
-Cerințele din barem sunt descrise în Cerințe.
+Cerințele din barem sunt descrise în [Cerințe](https://github.com/BiancaGabriela06/ProjectMDS/wiki/Cerințe).
 
 ## Membrii echipei
 * [Asăvoaei Bianca-Gabriela](https://github.com/BiancaGabriela06)
