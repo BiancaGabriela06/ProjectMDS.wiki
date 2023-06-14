@@ -2,9 +2,12 @@
 2. [x] [Diagrame](https://github.com/BiancaGabriela06/ProjectMDS/wiki/Diagrame)
 3. [x] Source control cu git : pagina de git a proiectului, unde se pot vedea commit-urile și branch-urile [AICI](https://github.com/BiancaGabriela06/ProjectMDS).
 4. [ ] Teste automate 
-5. [x] Raportare bug și rezolvare cu pull request 
+5. [x] Raportare bug și rezolvare cu pull request [AICI](https://github.com/BiancaGabriela06/ProjectMDS/issues/1)
 6. [x] Refactoring, code standards 
 7. [x] Comentarii cod
 8. [ ] Design patterns 
-9. [ ] Folosirea unui tool de AI care ajuta in timpul dezvoltării software
-10. [ ] Demo
+9. [x] Folosirea unui tool de AI care ajuta in timpul dezvoltării software penttru:
+- generare content
+- generare componenta CSS
+- rezolvare bug-uri
+10. [x] [Demo]()
