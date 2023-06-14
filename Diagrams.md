@@ -1,1 +1,5 @@
-![diagrams](https://user-images.githubusercontent.com/94484148/235010901-c728dde8-818e-4763-a1b3-0087a3672aed.jpeg)
+## Actor diagram
+![actor_diagram](https://github.com/BiancaGabriela06/ProjectMDS/assets/94484148/9011fc54-eb2f-4ed9-a69a-ae5077ed2e0d)
+## Database diagram
+![database_diagram](https://github.com/BiancaGabriela06/ProjectMDS/assets/94484148/648226b3-81a7-4584-a5cb-9eaee4d61a89)
+
