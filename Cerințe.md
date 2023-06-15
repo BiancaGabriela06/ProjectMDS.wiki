@@ -10,4 +10,4 @@
 - generare content
 - generare componenta CSS
 - rezolvare bug-uri
-10. [x] [Demo](https://www.youtube.com/watch?v=UWgtbt7PQv8)
+10. [x] [Demo](https://www.youtube.com/watch?v=WV7V2ihn2cE)
