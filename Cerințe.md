@@ -6,8 +6,5 @@
 6. [x] Refactoring, code standards 
 7. [x] Comentarii cod
 8. [ ] Design patterns 
-9. [x] Folosirea unui tool de AI care ajuta in timpul dezvoltării software pentru:
-- generare content
-- generare componenta CSS
-- rezolvare bug-uri
+9. [x] Folosirea unui tool de AI care ajuta in timpul dezvoltării software [AICI](https://github.com/BiancaGabriela06/ProjectMDS/wiki/Tool-AI)
 10. [x] [Demo](https://www.youtube.com/watch?v=WV7V2ihn2cE)
